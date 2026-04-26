@@ -1,0 +1,69 @@
+{
+    "Name": "Claude Terminal",
+    "Version": "0.1.0.0",
+    "Author": "Ali Elgin",
+    "Actions": [
+        {
+            "Name": "Slash Command",
+            "UUID": "com.mishigo.claude-terminal.slash",
+            "Icon": "imgs/actions/slash/icon",
+            "Tooltip": "Send a slash command (e.g. /clear) to the active iTerm2 session.",
+            "PropertyInspectorPath": "ui/slash-command.html",
+            "Controllers": ["Keypad"],
+            "States": [
+                {
+                    "Image": "imgs/actions/slash/key",
+                    "TitleAlignment": "middle"
+                }
+            ]
+        },
+        {
+            "Name": "Permission Response",
+            "UUID": "com.mishigo.claude-terminal.permission",
+            "Icon": "imgs/actions/permission/icon",
+            "Tooltip": "Answer a Claude Code permission prompt (Yes / Yes-and-don't-ask / No).",
+            "PropertyInspectorPath": "ui/permission-response.html",
+            "Controllers": ["Keypad"],
+            "States": [
+                {
+                    "Image": "imgs/actions/permission/key",
+                    "TitleAlignment": "middle"
+                }
+            ]
+        },
+        {
+            "Name": "Raw Send",
+            "UUID": "com.mishigo.claude-terminal.raw",
+            "Icon": "imgs/actions/raw/icon",
+            "Tooltip": "Send arbitrary text (and optional Enter) to the active iTerm2 session.",
+            "PropertyInspectorPath": "ui/raw-send.html",
+            "Controllers": ["Keypad"],
+            "States": [
+                {
+                    "Image": "imgs/actions/raw/key",
+                    "TitleAlignment": "middle"
+                }
+            ]
+        }
+    ],
+    "Category": "Claude Terminal",
+    "CategoryIcon": "imgs/plugin/category-icon",
+    "CodePath": "bin/plugin.js",
+    "Description": "Send slash commands and permission responses to a Claude Code session in iTerm2.",
+    "Icon": "imgs/plugin/marketplace",
+    "SDKVersion": 3,
+    "Software": {
+        "MinimumVersion": "7.1"
+    },
+    "OS": [
+        {
+            "Platform": "mac",
+            "MinimumVersion": "12"
+        }
+    ],
+    "Nodejs": {
+        "Version": "24",
+        "Debug": "enabled"
+    },
+    "UUID": "com.mishigo.claude-terminal"
+}

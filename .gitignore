@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+com.mishigo.claude-terminal.sdPlugin/bin/
+com.mishigo.claude-terminal.sdPlugin/logs/
+*.streamDeckPlugin

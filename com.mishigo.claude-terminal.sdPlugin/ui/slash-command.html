@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <title>Slash Command</title>
+    <meta charset="utf-8" />
+    <script src="https://sdpi-components.dev/releases/v4/sdpi-components.js"></script>
+</head>
+<body>
+    <sdpi-item label="Command">
+        <sdpi-select setting="command" default="/help">
+            <option value="/clear">/clear</option>
+            <option value="/compact">/compact</option>
+            <option value="/review">/review</option>
+            <option value="/help">/help</option>
+            <option value="/usage">/usage</option>
+        </sdpi-select>
+    </sdpi-item>
+    <sdpi-item label="Custom">
+        <sdpi-textfield setting="command" placeholder="/your-command (overrides above)"></sdpi-textfield>
+    </sdpi-item>
+    <sdpi-item label="Activate iTerm2">
+        <sdpi-checkbox setting="activate"></sdpi-checkbox>
+    </sdpi-item>
+</body>
+</html>
